@@ -214,6 +214,7 @@ Cryptocurrency study material resources
 * [Safe Bitcoin Cash](https://wallet.btc.com)
 * [Exodus](https://exodus.io)
 * [My Ether Wallet](https://myetherwallet.com)
+* [IMBA Wallet](https://imbawallet.com/) - Multi-chain USDT (TRC-20/TON), TON, and BTC wallet with Telegram Mini App (@imbawallet_bot), virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and Ed25519 Agent API/MCP.
 
 #### Hardware Wallets
 * [Ledger Nano S](https://ledgerwallet.com/)
