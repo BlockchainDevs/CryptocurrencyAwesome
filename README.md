@@ -68,6 +68,7 @@ Cryptocurrency study material resources
 * [Bitcoin Live: Scalable system for detecting bitcoin network behaviors in real time](http://snap.stanford.edu/class/cs224w-2015/projects_2015/Bitcoin_Live-_Scalable_system_for_detecting_bitcoin_network_behaviors_in_real_time.pdf) - Stanford University
 * [Forensics and Bitcoin](https://articles.forensicfocus.com/2015/01/16/forensics-bitcoin/)
 * [Evolution of the Bitcoin Address Graph](https://aic.ai.wu.ac.at/%7Epolleres/publications/filtz-etal-2017IDSC.pdf)
+* [Nano: A Feeless Distributed Cryptocurrency Network](https://content.nano.org/whitepaper/Nano_Whitepaper_en.pdf) - Colin LeMahieu (Nano, XNO)
 * [BitConduite: Visualizing and Analyzing Activity on the Bitcoin Network](https://hal.inria.fr/hal-01528605/) - INRIA
 * [Blockchain: practical implications of a revolutionary technology for financial markets and beyond](https://www.dlapiper.com/en/uk/insights/events/2016/04/blockchain-practical-implications/11-apr-2016/)  - DLA Piper
 * [Blockchain: the solution for transparency in product supply chains](https://www.provenance.org/whitepaper) - Project Provenance Ltd
