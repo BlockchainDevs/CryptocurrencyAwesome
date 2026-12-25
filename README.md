@@ -56,6 +56,7 @@ Cryptocurrency study material resources
     - **Scalability and Interoperability**: [aeternity](https://www.aeternity.com/), [BigchainDB](https://www.bigchaindb.com/), [COSMOS](https://cosmos.network/), [Ties Network](https://github.com/TiesNetwork), [Interledger](https://interledger.org/), [Raiden](http://raiden.network/), [Lightning Network](https://lightning.network/)
     - **Marketplaces Infrastructure**: [OpenBazaar](https://www.openbazaar.org/), [particl](https://particl.io/)
 * [A web-based demo fo Blockchain by Anders Brownworth](https://anders.com/blockchain/blockchain.html)
+* [NyxSynth](https://github.com/NyxSynth/testnet-validators) - Post-quantum AI currency public testnet validator kit (MIT) with an isolated anti-slashing signer enclave, deterministic 1-block finality, fixed 1B NYX cap, and 9-decimal pure-integer ledger.
 ### Whitepapers
 * [A Fistful of Bitcoins: Characterizing Payments Among Men with No Names](http://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf) - University of San Diego California
 * [A brave new world? What impact will distributed ledger technology have on the financial industry?](https://www.ecb.europa.eu/paym/pdf/infocus/20160422_infocus_dlt.pdf) -  The European Central Bank
