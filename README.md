@@ -316,6 +316,8 @@ Cryptocurrency study material resources
 * [Tradeblock](https://tradeblock.com/markets)
 * [Wallet Explorer](https://www.walletexplorer.com/)
 * [WebBtc](https://webbtc.com/)
+* [CoinPaprika](https://coinpaprika.com/)
+* [DexPaprika](https://dexpaprika.com/)
 
 
 ### Assets
