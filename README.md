@@ -126,6 +126,7 @@ Cryptocurrency study material resources
 * [Analysis: Around 70% of Bitcoins Unspent for Six Months or More](http://www.coindesk.com/analysis-around-70-bitcoins-dormant-least-six-months/)
 * [Contract Security, Design Patterns and Reputation](https://medium.com/@billgleim/contract-security-design-patterns-and-reputation-74d455162adb)
 * [Golden Cryptocurrency and Blockchain cluster](https://golden.com/wiki/Cluster%3A_Blockchain_%26_cryptocurrency)
+* [HODL & File](https://hodlandfile.beehiiv.com) - Plain-English crypto and memecoin tax basics for young traders, plus takes on the week's crypto news.
 
 ### Ethereum and Smart Contracts
 * [A Proof of Stake Design Philosophy](https://medium.com/@VitalikButerin/a-proof-of-stake-design-philosophy-506585978d51#.43e2aeta8) - Vitalik Buterin
